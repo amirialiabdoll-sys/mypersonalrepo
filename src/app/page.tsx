@@ -18,11 +18,9 @@ export default function LoginPage() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-center p-8 bg-gradient-to-br from-background to-secondary">
       <Card className="w-full max-w-md shadow-2xl">
-        <CardHeader className="text-center">
-          <div className="mx-auto mb-4">
-            <Icons.logo className="h-16 w-16" />
-          </div>
-          <CardTitle className="font-headline text-4xl font-bold text-primary">GeminiLearn</CardTitle>
+        <CardHeader className="text-center flex flex-col items-center">
+          <Icons.logo className="h-16 w-16" />
+          <CardTitle className="font-headline text-4xl font-bold text-primary mt-4">GeminiLearn</CardTitle>
           <CardDescription className="pt-2 text-lg">Learn smarter, not harder.</CardDescription>
         </CardHeader>
         <CardContent>
